@@ -1,16 +1,34 @@
 ## Hi there 👋
+Hi, I'm Shanvika Raj 👋
+🎓 B.Tech Computer Science Student
+🏫 Vellore Institute of Technology (VIT)
+📅 2025 – 2030
+📍 India
 
-<!--
-**Shanvika25/Shanvika25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👩‍💻 About Me
+I am a first-year B.Tech Computer Science student at Vellore Institute of Technology. I am passionate about learning programming, exploring new technologies, and building real-world projects. I am currently developing my skills in Python, problem-solving, and software development.
 
-Here are some ideas to get you started:
+🚀 What I'm Learning
+Python Programming
+Problem Solving
+Data Structures (Beginner)
+Artificial Intelligence (Basics)
+Machine Learning (Basics)
+🛠️ Skills
+Python (Beginner)
+Communication Skills
+Teamwork
+Problem Solving
+Basic Programming Knowledge
+🎯 Goals
+Build real-world projects
+Improve coding skills
+Learn AI and Machine Learning
+Participate in hackathons
+Gain internship experience
+📫 Contact Me
+📧 Email: shanvika.25mei10114@vitbhopal.ac.in
+🔗 LinkedIn:www.linkedin.com/in/shanvika-raj-582b243a5
+⭐ I’m excited to learn, grow, and build amazing things over the next four years!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
